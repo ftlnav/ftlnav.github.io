@@ -4,13 +4,15 @@
 
 The [English portal](https://ftlnav.github.io/) and [Chinese portal](https://ftlnav.github.io/zh-CN/) introduce the FTL Nav ecosystem.
 
-This repository is in initialization and architecture design. Implementation and releases are pending.
+The portal links to the Linux x86_64 first-flight build and installation guides for Hub and Outpost. Console and Pilot are planned.
 
 ## Documentation
 
 - [English landing page](docs/index.html)
 - [Chinese landing page](docs/zh-CN/index.html)
-- [Architecture draft](https://github.com/ftlnav/ftlnav-spec/blob/main/docs/architecture.md)
+- [Hub installation](https://github.com/ftlnav/ftlnav-hub/blob/main/docs/install.md)
+- [Outpost installation](https://github.com/ftlnav/ftlnav-outpost/blob/main/docs/install.md)
+- [Federation v1 contract](https://github.com/ftlnav/ftlnav-spec/blob/main/docs/federation-v1.md)
 
 GitHub Pages serves the static `docs/` directory from `main`. The site uses plain HTML and CSS.
 
