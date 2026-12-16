@@ -10,8 +10,8 @@
 
 - [中文首页](docs/zh-CN/index.html)
 - [英文首页](docs/index.html)
-- [Hub 安装指南](https://github.com/ftlnav/ftlnav-hub/blob/main/docs/install.md)
-- [Outpost 安装指南](https://github.com/ftlnav/ftlnav-outpost/blob/main/docs/install.md)
+- [Hub 安装指南](https://github.com/ftlnav/ftlnav-hub/blob/main/docs/install.zh-CN.md)
+- [Outpost 安装指南](https://github.com/ftlnav/ftlnav-outpost/blob/main/docs/install.zh-CN.md)
 - [联邦 v1 契约](https://github.com/ftlnav/ftlnav-spec/blob/main/docs/federation-v1.md)
 
 GitHub Pages 从 `main` 的 `docs/` 目录发布。站点采用 HTML 和 CSS。
