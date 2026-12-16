@@ -4,7 +4,7 @@
 
 The [English portal](https://ftlnav.github.io/) and [Chinese portal](https://ftlnav.github.io/zh-CN/) introduce the FTL Nav ecosystem.
 
-The portal links to the Linux x86_64 first-flight build and installation guides for Hub and Outpost. Console and Pilot are planned.
+The portal links to the Linux x86_64 candidate installation guides and guided setup for Hub and Outpost. Console and Pilot are planned.
 
 ## Documentation
 
