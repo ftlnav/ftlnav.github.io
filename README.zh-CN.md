@@ -4,7 +4,7 @@
 
 [英文门户](https://ftlnav.github.io/)和[中文门户](https://ftlnav.github.io/zh-CN/)介绍 FTL Nav 及各组件。
 
-门户提供 Hub 和 Outpost 的 Linux x86_64 首飞构建及安装入口。Console 和 Pilot 仍在规划中。
+门户提供 Hub 和 Outpost 的 Linux x86_64 候选安装指南。Console 正在开发可选的本机只读面板，Pilot 仍在规划中。公开二进制与发行清单尚未开放。
 
 ## 文档入口
 

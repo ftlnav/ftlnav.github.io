@@ -10,19 +10,23 @@
   <main>
     <nav aria-label="语言"><a lang="en" hreflang="en" href="../">English</a></nav>
     <h1>FTL Nav · 超空间导航</h1>
-    <p>FTL Nav（超空间导航）是开放式、模块化、自托管联邦代理网络。Hub 和 Outpost 独立运行。每个 Outpost 可向多个 Hub 授权，每个 Hub 可使用多个 Outpost 的资源。Pilot 直连选定的代理入口，Console 可按需部署。</p>
-    <p>Hub 和 Outpost 提供 Linux x86_64 候选安装指南和原生设置向导。Console 和 Pilot 仍在规划中。</p>
+    <p>FTL Nav（超空间导航）是开放式、模块化、自托管联邦代理网络。Hub 和 Outpost 独立运行。每个 Outpost 可向多个 Hub 授权，每个 Hub 可使用多个 Outpost 的资源。规划中的 Pilot 将直连选定的代理入口，Console 可按需部署。</p>
+    <p>Hub 和 Outpost 提供 Linux x86_64 候选安装指南和原生设置向导。Console 正在开发可选的本机只读面板，Pilot 仍在规划中。公开二进制与发行清单尚未开放。</p>
     <section>
       <h2>核心产品</h2>
       <ul>
         <li><a href="https://github.com/ftlnav/ftlnav-hub">Hub</a> · 独立订阅与用户管理中心</li>
         <li><a href="https://github.com/ftlnav/ftlnav-outpost">Outpost</a> · 独立代理节点</li>
-        <li><a href="https://github.com/ftlnav/ftlnav-console">Console</a> · 可选统一 Web 管理面板</li>
+        <li><a href="https://github.com/ftlnav/ftlnav-console">Console</a> · 可选本机只读面板</li>
         <li><a href="https://github.com/ftlnav/ftlnav-pilot">Pilot</a> · 多平台代理客户端</li>
       </ul>
     </section>
     <section>
       <h2>文档</h2>
+      <h3>安装与运维</h3>
+      <p>使用普通 Linux 用户，核对归档版本、来源、完整 SHA-256 和字节数。按对应指南运行安装器和向导。Console 仅在本机读取已授权实例的状态，请勿对外转发管理套接字。</p>
+      <p>升级前记录实例与端点标识，保留旧程序。按指南核对证书期限、配对、授权和两种协议的实际流量。回退程序时保留当前撤销记录。配置备份只能用于重建，无法恢复原有信任关系。</p>
+      <p>拟议的 <a href="../install/hub.sh">Hub</a> 和 <a href="../install/outpost.sh">Outpost</a> 安装入口目前只说明发行门禁，不下载软件。公共产品仓提供已核验候选归档的离线安装器源码。</p>
       <p>安装经过校验的候选版后，运行 <code>ftlnav-outpost init</code> 或 <code>ftlnav-hub init</code>。初始化向导支持简体中文与英文，可用 <code>config inspect</code> 查看每项设置来自哪个可选配置文件。</p>
       <ul>
         <li><a href="https://github.com/ftlnav/ftlnav-spec">开放协议与数据契约</a></li>
