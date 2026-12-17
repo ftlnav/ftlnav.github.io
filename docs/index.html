@@ -10,19 +10,23 @@
   <main>
     <nav aria-label="Language"><a lang="zh-CN" hreflang="zh-CN" href="zh-CN/">简体中文</a></nav>
     <h1>FTL Nav</h1>
-    <p>FTL Nav is an Open Federated Proxy Network designed for modular, self-hosted operation. Hubs and Outposts operate independently. Each Outpost can grant access to multiple Hubs, and each Hub can use resources from multiple Outposts. Pilot connects directly to the selected proxy endpoint. Console is optional.</p>
-    <p>Hub and Outpost have Linux x86_64 candidate installation guides and guided setup. Console and Pilot are planned.</p>
+    <p>FTL Nav is an Open Federated Proxy Network designed for modular, self-hosted operation. Hubs and Outposts operate independently. Each Outpost can grant access to multiple Hubs, and each Hub can use resources from multiple Outposts. The planned Pilot client will connect directly to the selected proxy endpoint. Console is optional.</p>
+    <p>Hub and Outpost have Linux x86_64 candidate installation guides and guided setup. Console is under development as an optional local read-only panel. Pilot is planned. Public binaries and release feeds are not available.</p>
     <section>
       <h2>Products</h2>
       <ul>
         <li><a href="https://github.com/ftlnav/ftlnav-hub">Hub</a> · Independent subscription and user management</li>
         <li><a href="https://github.com/ftlnav/ftlnav-outpost">Outpost</a> · Independent proxy node</li>
-        <li><a href="https://github.com/ftlnav/ftlnav-console">Console</a> · Optional unified web management panel</li>
+        <li><a href="https://github.com/ftlnav/ftlnav-console">Console</a> · Optional local read-only panel</li>
         <li><a href="https://github.com/ftlnav/ftlnav-pilot">Pilot</a> · Cross-platform proxy client</li>
       </ul>
     </section>
     <section>
       <h2>Documentation</h2>
+      <h3>Installation and maintenance</h3>
+      <p>Use an unprivileged Linux account. Check the archive version, source, full SHA-256 and byte count before running the installer and setup wizard in the product guide. Console reads authorized local instances. Keep their admin sockets private.</p>
+      <p>Record instance and endpoint IDs and retain the previous binary before upgrading. Check certificate expiry, pairing, grants and actual traffic over both protocols. Keep current revocations when reverting a binary. A configuration backup can rebuild settings but cannot restore trust relationships.</p>
+      <p>The proposed <a href="install/hub.sh">Hub</a> and <a href="install/outpost.sh">Outpost</a> installer entry points currently explain the release hold and do not download software. The product repositories provide offline installer source for a verified candidate archive.</p>
       <p>Install a verified candidate, then run <code>ftlnav-outpost init</code> or <code>ftlnav-hub init</code>. The guided setup supports English and Simplified Chinese. Use <code>config inspect</code> to see which optional configuration files supplied each setting.</p>
       <ul>
         <li><a href="https://github.com/ftlnav/ftlnav-spec">Open specification and data contracts</a></li>
